@@ -1,0 +1,17 @@
+{
+  "title": "ppanel-script",
+  "description": "Panghuli Studio 派生仓库 · perfect-panel/ppanel-script",
+  "navigation": {
+    "项目介绍": "#overview",
+    "问题反馈": "https://github.com/panghuli-studio/ppanel-script/issues",
+    "赞助": "#support"
+  },
+  "private": false,
+  "badges": [
+    {
+      "label": "Upstream",
+      "image": "https://img.shields.io/badge/upstream-perfect--panel%2Fppanel--script-8b5cf6?style=flat-square",
+      "url": "https://github.com/perfect-panel/ppanel-script"
+    }
+  ]
+}
