@@ -12,3 +12,4 @@ BRANCH_STRATEGY.md
 # docker compose up 之后一个 git add -A 就把整个数据库提交了进去。
 db/
 cache/
+.worktrees/

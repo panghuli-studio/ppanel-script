@@ -1,0 +1,2 @@
+# 2026-12-24: Historical upstream example signing secret (should be changed); production signing secret verified different in home-lab#512.
+6c6169a443d4abaed23d2a9e1d4457131aeb5309:config/ppanel.yml:generic-api-key:10
